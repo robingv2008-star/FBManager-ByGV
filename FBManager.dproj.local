@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2026/03/23 23:26:03.000.610,=C:\Users\giova\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/03/23 23:49:27.000.674,C:\Users\giova\Documents\Embarcadero\Studio\Projects\Unit1.dfm=C:\FBManager\MainUnit.dfm</Transaction>
+    <Transaction>2026/03/23 23:49:27.000.674,C:\Users\giova\Documents\Embarcadero\Studio\Projects\Unit1.pas=C:\FBManager\MainUnit.pas</Transaction>
+    <Transaction>2026/03/23 23:49:57.000.440,C:\Users\giova\Documents\Embarcadero\Studio\Projects\Project1.dproj=C:\FBManager\FBManager.dproj</Transaction>
+    <Transaction>2026/03/24 17:52:58.000.068,=C:\FBManager\Unit1.pas</Transaction>
+    <Transaction>2026/03/24 17:53:45.000.032,C:\FBManager\FrmNewDBUnit.dfm=C:\FBManager\Unit1.dfm</Transaction>
+    <Transaction>2026/03/24 17:53:45.000.032,C:\FBManager\FrmNewDBUnit.pas=C:\FBManager\Unit1.pas</Transaction>
+    <Transaction>2026/03/24 20:18:50.000.060,=C:\FBManager\Unit1.pas</Transaction>
+    <Transaction>2026/03/24 20:19:27.000.536,C:\FBManager\Unit1.dfm=C:\FBManager\FrmTableEditorUnit.dfm</Transaction>
+    <Transaction>2026/03/24 20:19:27.000.536,C:\FBManager\Unit1.pas=C:\FBManager\FrmTableEditorUnit.pas</Transaction>
+    <Transaction>2026/04/23 17:33:18.000.213,=C:\FBManager\Unit1.pas</Transaction>
+    <Transaction>2026/04/23 17:36:34.000.836,C:\FBManager\HelpUnit.pas=C:\FBManager\Unit1.pas</Transaction>
+    <Transaction>2026/04/23 17:36:34.000.836,C:\FBManager\HelpUnit.dfm=C:\FBManager\Unit1.dfm</Transaction>
+  </Transactions>
+</BorlandProject>
